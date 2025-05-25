@@ -35,6 +35,7 @@ class YtDlpDownloader(Downloader):
         'format': 'best',
         'outtmpl': os.path.join(path , '%(title)s.%(ext)s'),
         'noplaylist': not is_playlist,
+        'ignoreerrors': True,
       },
       FileExtension.MP3: {
         'format': 'bestaudio/best',
@@ -45,6 +46,7 @@ class YtDlpDownloader(Downloader):
         }],
         'outtmpl': os.path.join(path , '%(title)s.%(ext)s'),
         'noplaylist': not is_playlist,
+        'ignoreerrors': True,
       }
     }
 
